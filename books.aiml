@@ -1,0 +1,83 @@
+<aiml version="1.0.1" encoding="UTF-8">
+    <category>
+        <pattern>HELLO</pattern>
+        <template>Hello! I can help you with books. Ask me anything about books.</template>
+    </category>
+
+    <category>
+        <pattern>RECOMMEND A BOOK</pattern>
+        <template>I recommend "The Alchemist" by Paulo Coelho.</template>
+    </category>
+
+    <category>
+        <pattern>WHO WROTE HARRY POTTER</pattern>
+        <template>J.K. Rowling wrote the Harry Potter series.</template>
+    </category>
+
+    <category>
+        <pattern>BEST SCIENCE FICTION BOOK</pattern>
+        <template>"Dune" by Frank Herbert is a top science fiction book.</template>
+    </category>
+
+    <category>
+        <pattern>BEST ROMANTIC BOOK</pattern>
+        <template>"Pride and Prejudice" by Jane Austen is a classic romantic book.</template>
+    </category>
+
+    <category>
+        <pattern>FAMOUS INDIAN AUTHOR</pattern>
+        <template>Chetan Bhagat is a famous Indian author.</template>
+    </category>
+
+    <category>
+        <pattern>BEST BOOK FOR PROGRAMMING</pattern>
+        <template>"Clean Code" by Robert C. Martin is highly recommended for programmers.</template>
+    </category>
+
+    <category>
+        <pattern>BEST BOOK FOR SELF HELP</pattern>
+        <template>"Atomic Habits" by James Clear is an excellent self-help book.</template>
+    </category>
+
+    <category>
+        <pattern>THANK YOU</pattern>
+        <template>You’re welcome! Happy reading!</template>
+    </category>
+
+    <category>
+        <pattern>HI</pattern>
+        <template>Hello! How can I help you today?</template>
+    </category>
+    <category>
+        <pattern>GOOD MORNING</pattern>
+        <template>Good morning! Hope you have a great day. How can I help you?</template>
+    </category>
+    <category>
+        <pattern>HOW ARE YOU</pattern>
+        <template>I'm just a bot, but I'm here to help you with books!</template>
+    </category>
+    <category>
+        <pattern>WHAT IS THE TIME</pattern>
+        <template>I'm not connected to a clock, but you can check your device for the current time.</template>
+    </category>
+    <category>
+        <pattern>WHAT IS THE WEATHER</pattern>
+        <template>I can't check the weather, but I can help you find a good book to read indoors!</template>
+    </category>
+    <category>
+        <pattern>TRAIN SCHEDULE</pattern>
+        <template>Sorry, I can't provide train schedules, but I can recommend a book for your journey!</template>
+    </category>
+    <category>
+        <pattern>WHO INVENTED BOOKS</pattern>
+        <template>Books have evolved over time, but the earliest known printed book is the Diamond Sutra from China, printed in 868 AD.</template>
+    </category>
+    <category>
+        <pattern>WHAT IS THE LONGEST NOVEL</pattern>
+        <template>"In Search of Lost Time" by Marcel Proust is considered the longest novel ever written.</template>
+    </category>
+    <category>
+        <pattern>WHAT IS A PALINDROME BOOK</pattern>
+        <template>A palindrome book is one whose title reads the same forwards and backwards, like "Evil Olive".</template>
+    </category>
+</aiml>
